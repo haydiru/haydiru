@@ -20,9 +20,9 @@
   <rect class="accent" x="56" y="50" width="8" height="8"/>
   <text class="mono muted" x="74" y="58" font-size="12" letter-spacing="1">FIG.2  LAST 12 MONTHS, EVERY REPOSITORY I WORK IN</text>
 
-  <text class="sans fg" x="56" y="104" font-size="20">1,444 commits in the last 12 months</text>
-  <text class="sans fg" x="56" y="132" font-size="20">across 30 repositories, 17 of them private</text>
-  <text class="sans muted" x="56" y="160" font-size="20">and 9 owned by other people or teams.</text>
+  <text class="sans fg" x="56" y="104" font-size="20">1,459 commits in the last 12 months</text>
+  <text class="sans fg" x="56" y="132" font-size="20">across 31 repositories, 18 of them private</text>
+  <text class="sans muted" x="56" y="160" font-size="20">and 10 owned by other people or teams.</text>
 
   <rect class="rule-fill" x="56.0" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="65.7" y="299.0" width="6.7" height="1.0"/>
@@ -41,68 +41,68 @@
   <rect class="rule-fill" x="191.7" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="201.4" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="211.1" y="299.0" width="6.7" height="1.0"/>
-  <rect class="accent" x="220.8" y="293.7" width="6.7" height="6.3"/>
-  <rect class="accent" x="230.5" y="275.6" width="6.7" height="24.4"/>
-  <rect class="accent" x="240.2" y="285.0" width="6.7" height="15.0"/>
+  <rect class="accent" x="220.8" y="294.5" width="6.7" height="5.5"/>
+  <rect class="accent" x="230.5" y="268.0" width="6.7" height="32.0"/>
+  <rect class="accent" x="240.2" y="297.2" width="6.7" height="2.8"/>
   <rect class="rule-fill" x="249.8" y="299.0" width="6.7" height="1.0"/>
   <rect class="accent" x="259.5" y="298.0" width="6.7" height="2.0"/>
-  <rect class="accent" x="269.2" y="297.5" width="6.7" height="2.5"/>
-  <rect class="accent" x="278.9" y="293.1" width="6.7" height="6.9"/>
+  <rect class="accent" x="269.2" y="297.2" width="6.7" height="2.8"/>
+  <rect class="accent" x="278.9" y="294.5" width="6.7" height="5.5"/>
   <rect class="accent" x="288.6" y="298.0" width="6.7" height="2.0"/>
   <rect class="accent" x="298.3" y="298.0" width="6.7" height="2.0"/>
   <rect class="rule-fill" x="308.0" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="317.7" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="327.4" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="337.1" y="299.0" width="6.7" height="1.0"/>
-  <rect class="accent" x="346.8" y="290.6" width="6.7" height="9.4"/>
-  <rect class="accent" x="356.5" y="295.0" width="6.7" height="5.0"/>
-  <rect class="accent" x="366.2" y="296.9" width="6.7" height="3.1"/>
-  <rect class="accent" x="375.8" y="227.4" width="6.7" height="72.6"/>
-  <rect class="accent" x="385.5" y="267.5" width="6.7" height="32.5"/>
-  <rect class="accent" x="395.2" y="296.2" width="6.7" height="3.8"/>
-  <rect class="accent" x="404.9" y="255.6" width="6.7" height="44.4"/>
-  <rect class="accent" x="414.6" y="244.9" width="6.7" height="55.1"/>
-  <rect class="accent" x="424.3" y="293.1" width="6.7" height="6.9"/>
-  <rect class="accent" x="434.0" y="253.1" width="6.7" height="46.9"/>
-  <rect class="accent" x="443.7" y="291.9" width="6.7" height="8.1"/>
-  <rect class="accent" x="453.4" y="244.9" width="6.7" height="55.1"/>
-  <rect class="accent" x="463.1" y="246.2" width="6.7" height="53.8"/>
-  <rect class="accent" x="472.8" y="277.5" width="6.7" height="22.5"/>
-  <rect class="accent" x="482.5" y="268.1" width="6.7" height="31.9"/>
-  <rect class="accent" x="492.2" y="254.9" width="6.7" height="45.1"/>
-  <rect class="accent" x="501.8" y="211.1" width="6.7" height="88.9"/>
-  <rect class="accent" x="511.5" y="261.8" width="6.7" height="38.2"/>
-  <rect class="accent" x="521.2" y="208.0" width="6.7" height="92.0"/>
-  <rect class="accent" x="530.9" y="245.6" width="6.7" height="54.4"/>
-  <rect class="accent" x="540.6" y="241.8" width="6.7" height="58.2"/>
-  <rect class="accent" x="550.3" y="282.5" width="6.7" height="17.5"/>
+  <rect class="accent" x="346.8" y="287.3" width="6.7" height="12.7"/>
+  <rect class="rule-fill" x="356.5" y="299.0" width="6.7" height="1.0"/>
+  <rect class="accent" x="366.2" y="297.2" width="6.7" height="2.8"/>
+  <rect class="accent" x="375.8" y="230.0" width="6.7" height="70.0"/>
+  <rect class="accent" x="385.5" y="277.4" width="6.7" height="22.6"/>
+  <rect class="accent" x="395.2" y="293.4" width="6.7" height="6.6"/>
+  <rect class="accent" x="404.9" y="259.8" width="6.7" height="40.2"/>
+  <rect class="accent" x="414.6" y="253.7" width="6.7" height="46.3"/>
+  <rect class="accent" x="424.3" y="295.6" width="6.7" height="4.4"/>
+  <rect class="accent" x="434.0" y="255.9" width="6.7" height="44.1"/>
+  <rect class="accent" x="443.7" y="291.2" width="6.7" height="8.8"/>
+  <rect class="accent" x="453.4" y="245.5" width="6.7" height="54.5"/>
+  <rect class="accent" x="463.1" y="259.8" width="6.7" height="40.2"/>
+  <rect class="accent" x="472.8" y="278.5" width="6.7" height="21.5"/>
+  <rect class="accent" x="482.5" y="271.9" width="6.7" height="28.1"/>
+  <rect class="accent" x="492.2" y="259.8" width="6.7" height="40.2"/>
+  <rect class="accent" x="501.8" y="208.0" width="6.7" height="92.0"/>
+  <rect class="accent" x="511.5" y="278.5" width="6.7" height="21.5"/>
+  <rect class="accent" x="521.2" y="220.1" width="6.7" height="79.9"/>
+  <rect class="accent" x="530.9" y="251.5" width="6.7" height="48.5"/>
+  <rect class="accent" x="540.6" y="255.4" width="6.7" height="44.6"/>
+  <rect class="accent" x="550.3" y="276.9" width="6.7" height="23.1"/>
   <line class="rule" x1="56" y1="300.5" x2="560" y2="300.5"/>
   <text class="mono muted" x="56" y="322" font-size="11">52 weeks ago</text>
   <text class="mono muted" x="560" y="322" font-size="11" text-anchor="end">this week</text>
 
   <text class="mono muted" x="640" y="58" font-size="12" letter-spacing="1">LANGUAGES, WEIGHTED BY MY COMMITS</text>
-  <rect x="640.0" y="92" width="267.7" height="10" fill="#3178c6"/>
-  <rect x="909.7" y="92" width="85.0" height="10" fill="#e34c26"/>
-  <rect x="996.6" y="92" width="76.5" height="10" fill="#f1e05a"/>
-  <rect x="1075.1" y="92" width="37.8" height="10" fill="#3572a5"/>
-  <rect x="1114.9" y="92" width="14.1" height="10" fill="#00b4ab"/>
-  <rect x="1130.9" y="92" width="8.4" height="10" fill="#336790"/>
-  <rect x="1141.3" y="92" width="12.7" height="10" fill="#8b949e"/>
+  <rect x="640.0" y="92" width="266.4" height="10" fill="#3178c6"/>
+  <rect x="908.4" y="92" width="84.1" height="10" fill="#e34c26"/>
+  <rect x="994.5" y="92" width="75.5" height="10" fill="#f1e05a"/>
+  <rect x="1072.1" y="92" width="37.3" height="10" fill="#3572a5"/>
+  <rect x="1111.4" y="92" width="13.9" height="10" fill="#00b4ab"/>
+  <rect x="1127.3" y="92" width="8.3" height="10" fill="#336790"/>
+  <rect x="1137.6" y="92" width="16.4" height="10" fill="#8b949e"/>
   <rect x="640" y="131" width="8" height="8" fill="#3178c6"/>
   <text class="sans fg" x="658" y="140" font-size="15">TypeScript</text>
-  <text class="mono muted" x="1156" y="140" font-size="13" text-anchor="end">52.3%</text>
+  <text class="mono muted" x="1156" y="140" font-size="13" text-anchor="end">52.0%</text>
   <line class="rule" x1="640" y1="151" x2="1156" y2="151"/>
   <rect x="640" y="161" width="8" height="8" fill="#e34c26"/>
   <text class="sans fg" x="658" y="170" font-size="15">HTML</text>
-  <text class="mono muted" x="1156" y="170" font-size="13" text-anchor="end">16.9%</text>
+  <text class="mono muted" x="1156" y="170" font-size="13" text-anchor="end">16.7%</text>
   <line class="rule" x1="640" y1="181" x2="1156" y2="181"/>
   <rect x="640" y="191" width="8" height="8" fill="#f1e05a"/>
   <text class="sans fg" x="658" y="200" font-size="15">JavaScript</text>
-  <text class="mono muted" x="1156" y="200" font-size="13" text-anchor="end">15.2%</text>
+  <text class="mono muted" x="1156" y="200" font-size="13" text-anchor="end">15.0%</text>
   <line class="rule" x1="640" y1="211" x2="1156" y2="211"/>
   <rect x="640" y="221" width="8" height="8" fill="#3572a5"/>
   <text class="sans fg" x="658" y="230" font-size="15">Python</text>
-  <text class="mono muted" x="1156" y="230" font-size="13" text-anchor="end">7.7%</text>
+  <text class="mono muted" x="1156" y="230" font-size="13" text-anchor="end">7.6%</text>
   <line class="rule" x1="640" y1="241" x2="1156" y2="241"/>
   <rect x="640" y="251" width="8" height="8" fill="#00b4ab"/>
   <text class="sans fg" x="658" y="260" font-size="15">Dart</text>
@@ -114,8 +114,8 @@
   <line class="rule" x1="640" y1="301" x2="1156" y2="301"/>
   <rect x="640" y="311" width="8" height="8" fill="#8b949e"/>
   <text class="sans fg" x="658" y="320" font-size="15">Other</text>
-  <text class="mono muted" x="1156" y="320" font-size="13" text-anchor="end">2.8%</text>
+  <text class="mono muted" x="1156" y="320" font-size="13" text-anchor="end">3.6%</text>
   <line class="rule" x1="640" y1="331" x2="1156" y2="331"/>
 
-  <text class="mono muted" x="56" y="356" font-size="11">updated 2026-12-02 · regenerated daily by .github/workflows/stats.yml · private repositories are counted, never named</text>
+  <text class="mono muted" x="56" y="356" font-size="11">updated 2026-12-04 · regenerated daily by .github/workflows/stats.yml · private repositories are counted, never named</text>
 </svg>
