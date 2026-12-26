@@ -37,45 +37,45 @@
   <rect class="rule-fill" x="152.9" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="162.6" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="172.3" y="299.0" width="6.7" height="1.0"/>
-  <rect class="rule-fill" x="182.0" y="299.0" width="6.7" height="1.0"/>
-  <rect class="accent" x="191.7" y="294.6" width="6.7" height="5.4"/>
-  <rect class="accent" x="201.4" y="268.8" width="6.7" height="31.2"/>
-  <rect class="accent" x="211.1" y="297.3" width="6.7" height="2.7"/>
+  <rect class="accent" x="182.0" y="295.7" width="6.7" height="4.3"/>
+  <rect class="accent" x="191.7" y="298.0" width="6.7" height="2.0"/>
+  <rect class="accent" x="201.4" y="261.6" width="6.7" height="38.4"/>
+  <rect class="rule-fill" x="211.1" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="220.8" y="299.0" width="6.7" height="1.0"/>
   <rect class="accent" x="230.5" y="298.0" width="6.7" height="2.0"/>
-  <rect class="accent" x="240.2" y="297.3" width="6.7" height="2.7"/>
-  <rect class="accent" x="249.8" y="294.6" width="6.7" height="5.4"/>
+  <rect class="accent" x="240.2" y="293.9" width="6.7" height="6.1"/>
+  <rect class="accent" x="249.8" y="297.0" width="6.7" height="3.0"/>
   <rect class="accent" x="259.5" y="298.0" width="6.7" height="2.0"/>
   <rect class="accent" x="269.2" y="298.0" width="6.7" height="2.0"/>
   <rect class="rule-fill" x="278.9" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="288.6" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="298.3" y="299.0" width="6.7" height="1.0"/>
   <rect class="rule-fill" x="308.0" y="299.0" width="6.7" height="1.0"/>
-  <rect class="accent" x="317.7" y="287.6" width="6.7" height="12.4"/>
+  <rect class="accent" x="317.7" y="286.0" width="6.7" height="14.0"/>
   <rect class="rule-fill" x="327.4" y="299.0" width="6.7" height="1.0"/>
-  <rect class="accent" x="337.1" y="297.3" width="6.7" height="2.7"/>
-  <rect class="accent" x="346.8" y="231.7" width="6.7" height="68.3"/>
-  <rect class="accent" x="356.5" y="277.9" width="6.7" height="22.1"/>
-  <rect class="accent" x="366.2" y="293.5" width="6.7" height="6.5"/>
-  <rect class="accent" x="375.8" y="257.5" width="6.7" height="42.5"/>
-  <rect class="accent" x="385.5" y="258.0" width="6.7" height="42.0"/>
-  <rect class="accent" x="395.2" y="294.6" width="6.7" height="5.4"/>
-  <rect class="accent" x="404.9" y="257.5" width="6.7" height="42.5"/>
-  <rect class="accent" x="414.6" y="290.9" width="6.7" height="9.1"/>
-  <rect class="accent" x="424.3" y="242.4" width="6.7" height="57.6"/>
-  <rect class="accent" x="434.0" y="266.1" width="6.7" height="33.9"/>
-  <rect class="accent" x="443.7" y="274.2" width="6.7" height="25.8"/>
-  <rect class="accent" x="453.4" y="277.4" width="6.7" height="22.6"/>
-  <rect class="accent" x="463.1" y="260.7" width="6.7" height="39.3"/>
+  <rect class="accent" x="337.1" y="285.4" width="6.7" height="14.6"/>
+  <rect class="accent" x="346.8" y="234.2" width="6.7" height="65.8"/>
+  <rect class="accent" x="356.5" y="275.0" width="6.7" height="25.0"/>
+  <rect class="accent" x="366.2" y="289.0" width="6.7" height="11.0"/>
+  <rect class="accent" x="375.8" y="254.3" width="6.7" height="45.7"/>
+  <rect class="accent" x="385.5" y="252.5" width="6.7" height="47.5"/>
+  <rect class="accent" x="395.2" y="295.1" width="6.7" height="4.9"/>
+  <rect class="accent" x="404.9" y="251.3" width="6.7" height="48.7"/>
+  <rect class="accent" x="414.6" y="254.9" width="6.7" height="45.1"/>
+  <rect class="accent" x="424.3" y="246.4" width="6.7" height="53.6"/>
+  <rect class="accent" x="434.0" y="284.2" width="6.7" height="15.8"/>
+  <rect class="accent" x="443.7" y="267.1" width="6.7" height="32.9"/>
+  <rect class="accent" x="453.4" y="276.2" width="6.7" height="23.8"/>
+  <rect class="accent" x="463.1" y="245.2" width="6.7" height="54.8"/>
   <rect class="accent" x="472.8" y="208.0" width="6.7" height="92.0"/>
-  <rect class="accent" x="482.5" y="273.1" width="6.7" height="26.9"/>
-  <rect class="accent" x="492.2" y="224.7" width="6.7" height="75.3"/>
-  <rect class="accent" x="501.8" y="252.1" width="6.7" height="47.9"/>
-  <rect class="accent" x="511.5" y="258.6" width="6.7" height="41.4"/>
-  <rect class="accent" x="521.2" y="275.8" width="6.7" height="24.2"/>
-  <rect class="accent" x="530.9" y="280.1" width="6.7" height="19.9"/>
-  <rect class="accent" x="540.6" y="281.2" width="6.7" height="18.8"/>
-  <rect class="accent" x="550.3" y="273.6" width="6.7" height="26.4"/>
+  <rect class="accent" x="482.5" y="259.8" width="6.7" height="40.2"/>
+  <rect class="accent" x="492.2" y="223.8" width="6.7" height="76.2"/>
+  <rect class="accent" x="501.8" y="236.6" width="6.7" height="63.4"/>
+  <rect class="accent" x="511.5" y="261.6" width="6.7" height="38.4"/>
+  <rect class="accent" x="521.2" y="273.8" width="6.7" height="26.2"/>
+  <rect class="accent" x="530.9" y="276.2" width="6.7" height="23.8"/>
+  <rect class="accent" x="540.6" y="281.1" width="6.7" height="18.9"/>
+  <rect class="accent" x="550.3" y="270.1" width="6.7" height="29.9"/>
   <line class="rule" x1="56" y1="300.5" x2="560" y2="300.5"/>
   <text class="mono muted" x="56" y="322" font-size="11">52 weeks ago</text>
   <text class="mono muted" x="560" y="322" font-size="11" text-anchor="end">this week</text>
@@ -117,5 +117,5 @@
   <text class="mono muted" x="1156" y="320" font-size="13" text-anchor="end">4.7%</text>
   <line class="rule" x1="640" y1="331" x2="1156" y2="331"/>
 
-  <text class="mono muted" x="56" y="356" font-size="11">updated 2026-12-25 · regenerated daily by .github/workflows/stats.yml · private repositories are counted, never named</text>
+  <text class="mono muted" x="56" y="356" font-size="11">updated 2026-12-26 · regenerated daily by .github/workflows/stats.yml · private repositories are counted, never named</text>
 </svg>
