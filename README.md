@@ -27,9 +27,24 @@ I'm Haidir, based in Jakarta, Indonesia. I run PT HM Tech Innovation and I'm ope
 <td width="33%" valign="top"><a href="#ao-mart"><img src="./assets/apps/thumb-ao-mart.webp" alt="AO Mart screenshot" width="100%"></a><br><a href="#ao-mart"><b>AO Mart</b></a><br>Quick-commerce storefront tied to the POS</td>
 <td width="33%" valign="top"><a href="#strata"><img src="./assets/apps/thumb-strata.webp" alt="Strata screenshot" width="100%"></a><br><a href="#strata"><b>Strata</b></a><br>Project tracking that AI assistants can use</td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="#hr-automation"><img src="./assets/apps/thumb-hr-automation.webp" alt="HR Automation screenshot" width="100%"></a><br><a href="#hr-automation"><b>HR Automation</b></a><br>Scores CVs and runs the hiring pipeline</td>
+<td width="33%" valign="top"><a href="#kasirpro"><img src="./assets/apps/thumb-kasirpro.webp" alt="KasirPro screenshot" width="100%"></a><br><a href="#kasirpro"><b>KasirPro</b></a><br>Shift cash, bills and payroll for minimarkets</td>
+<td width="33%" valign="top"><a href="#gate-receiving"><img src="./assets/apps/thumb-gate.webp" alt="Gate Receiving screenshot" width="100%"></a><br><a href="#gate-receiving"><b>Gate Receiving</b></a><br>Checks deliveries against the ERP at the gate</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="#kpi-console"><img src="./assets/apps/thumb-kpi.webp" alt="KPI Console screenshot" width="100%"></a><br><a href="#kpi-console"><b>KPI Console</b></a><br>Staff targets and scores in one system</td>
+<td width="33%" valign="top"><a href="#production-control"><img src="./assets/apps/thumb-production.webp" alt="Production Control screenshot" width="100%"></a><br><a href="#production-control"><b>Production Control</b></a><br>Corrects production data without losing the original</td>
+<td width="33%" valign="top"><a href="#sales-ai-agents"><img src="./assets/apps/thumb-agents.webp" alt="Sales AI Agents screenshot" width="100%"></a><br><a href="#sales-ai-agents"><b>Sales AI Agents</b></a><br>Eleven agents, one approval gate</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="#bemind"><img src="./assets/apps/thumb-bemind.webp" alt="BeMind screenshot" width="100%"></a><br><a href="#bemind"><b>BeMind</b></a><br>English speaking practice from your own CV</td>
+<td width="33%" valign="top"><a href="#quocost"><img src="./assets/apps/thumb-quocost.webp" alt="QuoCost screenshot" width="100%"></a><br><a href="#quocost"><b>QuoCost</b></a><br>Quotation PDF to installation cost</td>
+<td width="33%" valign="top"><a href="#automation-and-infrastructure"><img src="./assets/apps/thumb-n8n.webp" alt="Workflow automation screenshot" width="100%"></a><br><a href="#automation-and-infrastructure"><b>Workflow automation</b></a><br>Alerts, monitoring and reports that run themselves</td>
+</tr>
 </table>
 
-Every picture is the real application. Business apps are shown with sample data.
+Every picture is the real application. Business apps are shown with sample data, or with company details removed.
 
 <br>
 
@@ -90,6 +105,78 @@ Turns a quotation PDF into an itemised installation cost. Each result keeps the 
 old quote still gives the same number after prices change.
 
 <img src="./assets/apps/quocost.webp" alt="QuoCost dashboard with a sample calculation" width="100%">
+
+### HR Automation
+`Next.js 16` `Supabase` `Gemini` `Google Calendar` · [Repository](https://github.com/haydiru/HR-Automation)
+
+**The problem:** recruiters read hundreds of CVs by hand, and good candidates wait too long for an answer.
+
+<img src="./assets/apps/hr-automation.webp" alt="HR Automation candidate list with an AI match score per applicant" width="100%">
+
+- **Scores every CV against the job.** Required and optional criteria are set per position, with a passing grade.
+- **Runs the pipeline.** Applications arrive from a public form or an inbox, then move through stages the company defines.
+- **Keeps companies apart.** Row-level security in the database separates each company's data.
+
+### KasirPro
+`Next.js` `PostgreSQL` `Prisma` `Gmail API` · [Repository](https://github.com/haydiru/Kasir-Pro) · [Live app](https://kasir-pro-three.vercel.app)
+
+**The problem:** the cash in the drawer, the shift report and the digital payments rarely agree, and nobody knows why.
+
+<img src="./assets/apps/kasirpro.webp" alt="KasirPro owner dashboard with 30 days of sample sales" width="100%">
+
+- **Closes every shift.** Cash, card, digital sales and expenses are reported by the cashier and verified by the owner.
+- **Matches payments.** Payment notices in Gmail are compared with the sales that were recorded.
+- **Runs the back office.** Attendance, supplier bills, returns, cash book and staff schedules in one place.
+
+### Gate Receiving
+`Python` `Flask` `Dynamics 365 Business Central` · private repository
+
+**The problem:** goods arrive at the gate, but the office finds out days later and nobody can prove which supplier was late.
+
+<img src="./assets/apps/gate-receiving.webp" alt="Receiving dashboard with arrival trend and supplier scorecard, sample data" width="100%">
+
+- **Checks against the ERP.** Only released purchase orders appear, and partial deliveries are added up automatically.
+- **Grades suppliers on facts.** Real arrival dates are compared with the promised dates.
+- **Keeps proof.** Delivery note photos are taken on a phone at the gate, and every change is logged.
+
+### KPI Console
+`Next.js` `MariaDB` `DingTalk` · private repository
+
+**The problem:** staff targets lived in a spreadsheet that anyone could change and nobody could trace.
+
+<img src="./assets/apps/kpi.webp" alt="KPI Console: adding an employee with a target template in one step" width="100%">
+
+- **One step to add a person.** A job template fills in the indicators and targets.
+- **History stays true.** Targets are versioned, so last quarter's score does not change when a target does.
+- **Everyone sees their part.** Views for the employee, the team and the department, with results sent through DingTalk.
+
+### Production Control
+`Next.js` `MariaDB` `DingTalk` · private repository
+
+**The problem:** production requests come in with missing numbers, and fixing them by hand destroys the original record.
+
+<img src="./assets/apps/production.webp" alt="Production Control dashboard, figures blurred" width="100%">
+
+- **Corrections sit on top.** The source data is never edited. Each correction is stored separately, with a reason.
+- **One click back.** An administrator can return any value to the original, and the history remains.
+
+### Sales AI Agents
+`TypeScript` `HubSpot API` `Local LLM` · private repository
+
+**The problem:** one person cannot research prospects, write, follow up and answer replies at the same time.
+
+<img src="./assets/apps/ai-agents.webp" alt="Status board of the sales AI agents, each with its job and last run" width="100%">
+
+- **Eleven agents with separate jobs.** Research, compliance, scoring, drafting, replies and meeting follow-up, among others.
+- **One gate for sending.** If a check or an audit entry fails, nothing is sent.
+- **Tested before use.** The AI must pass a fixed set of cases before it may work. Outreach Console grew out of this system.
+
+### Private company AI
+`Open WebUI` `Ollama` `SearXNG` `MCP` · private repository
+
+A chat assistant on the company's own server, so questions and files stay inside. I built the setup, the connections to
+DingTalk and Google Drive, and the tools that check web facts against their source. The interface is the open-source
+[Open WebUI](https://github.com/open-webui/open-webui).
 
 <br>
 
@@ -154,14 +241,34 @@ never see more than the person who is asking.
 
 <br>
 
-## Public code
+### BeMind
+`Flutter` `Supabase` `LLM` · [Repository](https://github.com/haydiru/BeMind)
 
-| Repository | What to look at |
+**The problem:** people practise English with sentences they will never use in a real interview.
+
+<img src="./assets/apps/bemind.webp" alt="BeMind interface preview: personal context and interview practice" width="100%">
+
+- **Your own story as the lesson.** A CV or voice note becomes speaking practice, read from a teleprompter.
+- **Keeps working.** If one AI provider fails, the app moves to the next.
+
+<br>
+
+## Automation and infrastructure
+
+<img src="./assets/apps/n8n-workflow.webp" alt="n8n workflow that turns alert emails into tasks" width="100%">
+
+| Project | What it solves |
 |---|---|
-| [HR Automation](https://github.com/haydiru/HR-Automation) | Recruitment SaaS that scores CVs with an LLM. Company data is separated in the database itself with row-level security. |
-| [KasirPro](https://github.com/haydiru/Kasir-Pro) | Shift reports, petty cash, supplier bills and payroll for minimarkets. Matches Gmail payment notices to recorded sales. |
-| [BeMind](https://github.com/haydiru/BeMind) | Flutter app that turns a CV or voice note into English speaking practice, with fallback across AI providers. |
-| [mrwealthai-com](https://github.com/haydiru/mrwealthai-com) | Company site and product registry. |
+| [Gmail to Todoist alerts](https://github.com/haydiru/gmail-todoist-alert-automation) | Turns alert emails into tasks. A second workflow reports when the first one fails. |
+| [Website uptime monitor](https://github.com/haydiru/website-uptime-monitor) | Checks sites and sends an alert when one goes down. |
+| [US IPO report](https://github.com/haydiru/us-ipo-2026-report) | Collects SEC EDGAR filings into a checked workbook. |
+| [Subscription register](https://github.com/haydiru/subscription-renewal-register-2026) | A renewal workbook with live formulas and a separate audit script, shown with fictional data. |
+| [WhatsApp session portal](https://github.com/haydiru/waha-qr-portal) | Lets staff reconnect WhatsApp by QR without opening the admin panel. |
+| PDF and image to text | An API that picks the right method per page: embedded text, OCR or both. Private. |
+| Backup and standby server | Copies databases and files to a second server that can take over with one command. Rehearsed in isolation. Private. |
+
+Also public: [insight-dev](https://github.com/haydiru/insight-dev), engineering case studies from my own projects,
+[mrwealthai-com](https://github.com/haydiru/mrwealthai-com), my company site, and [GIS](https://github.com/haydiru/GIS), my 2016 thesis project in PHP.
 
 <br>
 
@@ -171,10 +278,10 @@ AI tools make it easy to produce a demo. These are the parts that keep a system 
 
 | | What I do | Where |
 |---|---|---|
-| **Spec first** | A written product spec and interface spec before code | All projects above |
+| **Spec first** | A written product spec and interface spec before code | AO Kasir, HR Automation, BeMind |
 | **Access control** | Permissions enforced on the server or in the database, never only on the screen | Strata, HR Automation |
 | **Protected secrets** | Tokens encrypted with AES-256-GCM | DingTalk gateway |
-| **Audit trail** | Sensitive actions recorded with who and when | AO Kasir, Outreach Console, Strata |
+| **Audit trail** | Sensitive actions recorded with who and when | AO Kasir, Gate Receiving, Production Control, Strata |
 | **Built for failure** | Offline work, queues, retries and backups | AO Kasir, Outreach Console |
 | **Room to grow** | Separate data per company or brand, and AI providers that can be swapped | HR Automation, Outreach Console |
 
@@ -200,7 +307,7 @@ Counted from every repository I work in, including private and client repositori
 | Mobile and desktop | React Native (Expo), Flutter, Tauri |
 | Data | PostgreSQL, Supabase, MariaDB, SQLite, Prisma, Drizzle |
 | AI | Gemini, OpenAI and Anthropic APIs, OpenRouter, MCP |
-| Integrations | HubSpot, Shopify, Shopee, Gmail, Google Drive, DingTalk, n8n |
+| Integrations | HubSpot, Shopify, Shopee, Gmail, Google Drive, DingTalk, Dynamics 365, n8n |
 | Infrastructure | Docker, Coolify, Vercel, Fly.io, Cloudflare |
 
 <br>
