@@ -1,11 +1,13 @@
+<p>
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-m.webp">
   <source media="(max-width: 640px)" srcset="./assets/hero-light-m.webp">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp">
   <img src="./assets/hero-light.webp" alt="Haidir Magribi, AI full-stack engineer. Software that stops your business losing money and time." width="100%">
 </picture>
+</p>
 
-<br>
+Find the problem closest to yours. Each link goes to the app I built for it.
 
 | If this is your problem | I have already built |
 |---|---|
