@@ -1,11 +1,23 @@
-<img src="./assets/header.svg" alt="Haidir Magribi, AI full-stack engineer" width="100%">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-m.webp">
+  <source media="(max-width: 640px)" srcset="./assets/hero-light-m.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp">
+  <img src="./assets/hero-light.webp" alt="Haidir Magribi, AI full-stack engineer. Software that stops your business losing money and time." width="100%">
+</picture>
 
-I find the step in a business that leaks money or time, and build the software that closes it. I have done this for
-shops, sales teams, manufacturers and consumers, from the first spec to the store release and the support after it.
+| If this is your problem | I have already built |
+|---|---|
+| Stock, cash and cashier reports never agree | [AO Kasir](#ao-kasir) and [KasirPro](#kasirpro) |
+| Sales follow-up lives in spreadsheets and inboxes | [Outreach Console](#outreach-console), connected to HubSpot |
+| You want Claude or Gemini to work inside your own systems | [MCP servers](#mcp-servers) with access control per person |
+| Your team retypes data between ERP, PDF and Excel | [Gate Receiving](#gate-receiving), [QuoCost](#quocost) and [PropForma Lens](#propforma-lens) |
+| You need an app people can install | [AsapRadar](#asapradar) and [FlagCheck](#flagcheck), live on Google Play |
 
-I'm Haidir, based in Jakarta, Indonesia. I run PT HM Tech Innovation and I'm open to contract work and remote roles.
+**Tell me what is slow or leaking in your business: [official@mrwealthai.com](mailto:official@mrwealthai.com)**
 
-[Email](mailto:official@mrwealthai.com) &nbsp;·&nbsp; [LinkedIn](https://id.linkedin.com/in/haidir-magribi) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@haidir_tech) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/developer?id=Hai+developer)
+I run PT HM Tech Innovation in Jakarta, Indonesia (UTC+7), and I'm open to contract work and remote roles.
+
+[LinkedIn](https://id.linkedin.com/in/haidir-magribi) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@haidir_tech) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/developer?id=Hai+developer)
 
 <br>
 
