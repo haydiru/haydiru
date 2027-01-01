@@ -5,6 +5,8 @@
   <img src="./assets/hero-light.webp" alt="Haidir Magribi, AI full-stack engineer. Software that stops your business losing money and time." width="100%">
 </picture>
 
+<br>
+
 | If this is your problem | I have already built |
 |---|---|
 | Stock, cash and cashier reports never agree | [AO Kasir](#ao-kasir) and [KasirPro](#kasirpro) |
